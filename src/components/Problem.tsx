@@ -95,6 +95,18 @@ export default function Problem() {
             for JOBPAKT <span className="text-brand-orange font-semibold">10x over</span>.
           </p>
         </div>
+
+        {/* Last mile section */}
+        <div className="mt-20 pt-16 border-t border-white/[0.06] text-center max-w-3xl mx-auto">
+          <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4">
+            <span className="text-brand-orange">ChatGPT</span> can answer your questions.
+            <br className="hidden sm:block" />
+            <span className="text-brand-orange">Jobpakt</span> runs your business.
+          </h3>
+          <p className="text-brand-gray-400 text-lg leading-relaxed">
+            AI assistants are great for thinking — but they can't dispatch a truck, book a job, send an invoice, or follow up with a customer. Jobpakt is where AI meets operations. The last mile between 'what should I do?' and 'it's already done.'
+          </p>
+        </div>
       </div>
     </section>
   );
