@@ -45,13 +45,21 @@ export default function Navbar() {
             </span>
           </a>
 
-          {/* CTA */}
-          <a
-            href="#waitlist"
-            className="bg-brand-orange hover:bg-brand-orange-light text-white font-bold px-6 py-3 rounded-xl transition-all duration-200 text-sm sm:text-base shadow-lg shadow-brand-orange/20 hover:shadow-brand-orange/30 hover:scale-[1.02] active:scale-[0.98]"
-          >
-            Join the Founding 25
-          </a>
+          {/* Nav Links + CTA */}
+          <div className="flex items-center gap-6">
+            <a
+              href="/ai-check"
+              className="hidden sm:inline-flex text-brand-gray-400 hover:text-white text-sm font-semibold transition-colors duration-200"
+            >
+              Free AI Check
+            </a>
+            <a
+              href="#waitlist"
+              className="bg-brand-orange hover:bg-brand-orange-light text-white font-bold px-6 py-3 rounded-xl transition-all duration-200 text-sm sm:text-base shadow-lg shadow-brand-orange/20 hover:shadow-brand-orange/30 hover:scale-[1.02] active:scale-[0.98]"
+            >
+              Join the Founding 25
+            </a>
+          </div>
         </div>
       </div>
     </nav>

@@ -45,8 +45,8 @@ export default function Hero() {
           Every missed call is a customer who hired someone else.
         </p>
         <p className="text-lg sm:text-xl md:text-2xl text-brand-gray-300 max-w-3xl mx-auto mb-12 leading-relaxed">
-          JOBPAKT texts back in seconds, books the appointment, and follows up
-          — so you never lose another job.
+          JOBPAKT answers your phone, books the job, dispatches the tech, and follows up
+          — while you're on the roof doing real work.
         </p>
 
         {/* CTA cluster */}
